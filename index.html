@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#171717">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2220%22 fill=%22%23171717%22/><text x=%2250%22 y=%2268%22 text-anchor=%22middle%22 font-size=%2256%22 fill=%22%23C8A96A%22>Ｐ</text></svg>">
+  <title>Parsani Hotel | Fine Dining</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <nav class="navbar" id="navbar">
+    <a class="nav-logo" href="#home"><i class="fas fa-utensils"></i><span>PARSANI <b>HOTEL</b></span></a>
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu"><i class="fas fa-bars"></i></button>
+    <div class="nav-links" id="navLinks">
+      <a href="#home">Home</a><a href="#menu">Menu</a><a href="#recipes">Signature</a>
+      <a href="#reservation">Reservations</a><a href="#contact">Contact</a>
+      <button class="nav-portal" id="portalBtn">Operations</button>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode"><i class="fas fa-moon"></i></button>
+    </div>
+  </nav>
+
+  <header id="home" class="hero">
+    <div class="hero-backdrop"></div>
+    <div class="hero-content">
+      <p class="eyebrow">FINE DINING · DHANTA</p>
+      <h1>Hospitality,<br><em>elevated.</em></h1>
+      <p class="hero-copy">An elegant celebration of Indian heritage and contemporary craft.</p>
+      <div class="hero-actions">
+        <a class="btn btn-gold" href="#menu">Explore the menu</a>
+        <button class="btn btn-ghost" data-open-reservation>Reserve a table</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="story section">
+      <div class="story-copy">
+        <p class="eyebrow dark">OUR STORY</p>
+        <h2>A table for moments<br>that linger.</h2>
+        <p>Parsani Hotel brings warm Gujarati hospitality together with exacting technique. Each plate is composed around seasonal ingredients, generous flavour and graceful presentation.</p>
+        <button class="text-link" id="storyBtn">Discover our philosophy <i class="fas fa-arrow-right"></i></button>
+      </div>
+      <div class="story-image">
+        <img src="https://images.pexels.com/photos/941861/pexels-photo-941861.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Elegant Parsani Hotel dining room" loading="lazy">
+      </div>
+    </section>
+
+    <section id="menu" class="menu-section section">
+      <div class="section-heading">
+        <div><p class="eyebrow dark">THE COLLECTION</p><h2>Discover our menu</h2></div>
+        <div class="menu-tools">
+          <label class="search-box"><i class="fas fa-search"></i><input id="menuSearch" type="search" placeholder="Search dishes"></label>
+        </div>
+      </div>
+      <div class="menu-tabs" id="menuTabs"></div>
+      <div class="menu-filters">
+        <button class="filter-chip active" data-diet="All">All</button>
+        <button class="filter-chip" data-diet="Vegetarian">Vegetarian</button>
+        <button class="filter-chip" data-diet="Vegan">Vegan</button>
+        <button class="filter-chip" data-diet="Non-Vegetarian">Non-Veg</button>
+        <label>From ₹ <input id="priceFilter" type="range" min="100" max="2500" value="2500"></label>
+      </div>
+      <div class="menu-grid" id="menuGrid"></div>
+      <button class="load-more" id="loadMore">Explore more</button>
+    </section>
+
+    <section id="recipes" class="recipes-section section">
+      <div class="section-heading">
+        <div><p class="eyebrow dark">FROM OUR KITCHEN</p><h2>Chef’s Signature Recipes</h2></div>
+      </div>
+      <div class="featured-recipe" id="featuredRecipe"></div>
+      <div class="recipe-grid" id="recipeGrid"></div>
+    </section>
+
+    <section id="reservation" class="reservation-section section">
+      <div class="reservation-panel">
+        <div><p class="eyebrow">RESERVATIONS</p><h2>A table awaits.</h2><p>Dinner, celebrations and private gatherings.</p></div>
+        <form id="reservationForm" class="reservation-form">
+          <div class="form-row"><label>Date<input type="date" name="date" required></label><label>Time<select name="time" required><option value="">Select</option><option>12:00 PM</option><option>1:30 PM</option><option>7:00 PM</option><option>8:30 PM</option></select></label></div>
+          <div class="form-row"><label>Guests<select name="guests" required><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>8</option></select></label><label>Seating<select name="area"><option>Main Dining</option><option>Private Dining</option><option>Terrace</option></select></label></div>
+          <label>Name<input type="text" name="name" required></label>
+          <div class="form-row"><label>Phone<input type="tel" name="phone" required></label><label>Email<input type="email" name="email"></label></div>
+          <label>Special requests<textarea name="requests" rows="3"></textarea></label>
+          <button class="btn btn-gold" type="submit">Confirm reservation</button>
+        </form>
+      </div>
+    </section>
+
+    <section id="contact" class="contact section">
+      <div><p class="eyebrow dark">CONTACT</p><h2>We look forward<br>to welcoming you.</h2></div>
+      <div class="contact-details">
+        <p><i class="fas fa-location-dot"></i> Fairsque Mall Street, near Vishram Gruh Highway, Danta 385120</p>
+        <p><i class="fas fa-phone"></i> 6354200378</p>
+        <p><i class="fas fa-envelope"></i> parsanirehan0169@gmail.com</p>
+      </div>
+    </section>
+  </main>
+
+  <aside class="cart-drawer" id="cartDrawer" aria-hidden="true">
+    <div class="drawer-head"><div><p class="eyebrow dark">YOUR ORDER</p><h3>Table <span id="cartTable">—</span></h3></div><button id="cartClose" aria-label="Close cart"><i class="fas fa-xmark"></i></button></div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="drawer-foot">
+      <div class="bill-line"><span>Subtotal</span><b id="subtotal">₹0</b></div>
+      <div class="bill-line"><span>GST (5%)</span><b id="tax">₹0</b></div>
+      <div class="bill-line"><span>Service (5%)</span><b id="service">₹0</b></div>
+      <div class="bill-total"><span>Total</span><b id="cartTotal">₹0</b></div>
+      <label class="notes-label">Cooking instructions<textarea id="orderNotes" rows="2" placeholder="Less spicy, no onion, etc."></textarea></label>
+      <button class="btn btn-gold" id="placeOrder">Place order</button>
+    </div>
+  </aside>
+  <div class="cart-backdrop" id="cartBackdrop"></div>
+  <button class="cart-float" id="cartToggle" aria-label="Open order"><i class="fas fa-bag-shopping"></i><span id="cartCount">0</span></button>
+  <button class="support-float" id="supportBtn" aria-label="Customer support"><i class="fas fa-headset"></i></button>
+
+  <div class="modal" id="portalModal">
+    <div class="portal-shell">
+      <div class="portal-side"><h3>PARSANI<br><span>OPERATIONS</span></h3><nav id="portalNav"><button class="active" data-view="dashboard"><i class="fas fa-chart-pie"></i>Dashboard</button><button data-view="tables"><i class="fas fa-chair"></i>Tables</button><button data-view="pos"><i class="fas fa-cash-register"></i>POS</button><button data-view="kds"><i class="fas fa-kitchen-set"></i>Kitchen</button><button data-view="reservations"><i class="fas fa-calendar-check"></i>Reservations</button><button data-view="inventory"><i class="fas fa-boxes-stacked"></i>Inventory</button></nav></div>
+      <div class="portal-main"><div class="portal-head"><div><p class="eyebrow dark">RESTORANTE CONTROL</p><h2 id="portalTitle">Dashboard</h2></div><button class="portal-close" id="portalClose"><i class="fas fa-xmark"></i></button></div><div id="portalView"></div></div>
+    </div>
+  </div>
+
+  <div class="modal" id="recipeModal"><div class="recipe-modal-card" id="recipeModalCard"></div></div>
+  <div class="toast" id="toast"></div>
+  <script src="menu-data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
